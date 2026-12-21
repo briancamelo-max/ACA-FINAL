@@ -1,0 +1,6 @@
+{
+  "name": "NexoAPI",
+  "description": "Sistema de Tickets de Soporte Técnico (Mesa de Ayuda) con Backend REST Express, PostgreSQL, MER, seguridad HTTP y documentación OpenAPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
